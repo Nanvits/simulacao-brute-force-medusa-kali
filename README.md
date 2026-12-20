@@ -1,1 +1,1 @@
-# simulacao-brute-force-medusa-kali
+# Simulação de Ataque de Brute Force de Senhas com Medusa e Kali Linux
